@@ -3,34 +3,28 @@
   "active_task": {
     "task_id": "mnemo-audit-v1",
     "last_phase": "phase 4",
-    "active_phase": 4,
-    "status": "in_progress",
-    "updated_at": 1793722762.0294907,
-    "owner": "kilo:audit",
+    "active_phase": 5,
+    "status": "completed",
+    "updated_at": 1794757184.5856383,
+    "owner": "mistral:cli",
     "started_by": "kilo:audit",
-    "continuations": []
+    "continuations": [
+      {
+        "agent": "mistral:cli",
+        "from": "kilo:audit",
+        "at": 1794757184.5856383
+      }
+    ],
+    "workspaces": [
+      {
+        "name": "mnemo",
+        "path": "projects/mnemo"
+      }
+    ],
+    "completed_at": 1794757186.6556137,
+    "completed_head": "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae"
   },
   "checkpoints": [
-    {
-      "task_id": "mnemo-sm2-v1",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "description": "[4/6] Stats complete: pure summarize() with maturity counts, due-today, log-based retention and 7-day forecast; stats command and Deck.snapshot; 75 tests green (failing-first: 3 errors before implementation); fix+check: test, hygiene, guidelines, secrets 4/4; checklists: passed",
-      "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1792615119.876107,
-      "timestamp_str": "2026-10-21 23:38:39"
-    },
-    {
-      "task_id": "mnemo-sm2-v1",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "description": "[5/6] Card management complete: partial edit_card keeping scheduling state, remove_card freeing the id, --deck filter on list/study/stats with deck-scoped retention; 90 tests green (failing-first: 15 errors before implementation); fix+check: test, hygiene, guidelines, secrets 4/4; checklists: passed",
-      "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1792615750.9466693,
-      "timestamp_str": "2026-10-21 23:49:10"
-    },
     {
       "task_id": "mnemo-sm2-v1",
       "phase": "phase 4",
@@ -232,6 +226,41 @@
       "timestamp": 1793722762.0294907,
       "timestamp_str": "2026-11-03 19:19:22",
       "agent": "kilo:audit"
+    },
+    {
+      "task_id": "mnemo-audit-v1",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "description": "[4/4] Post-fix delivery: gitattributes seeded, map and README refreshed, aikit check mnemo --strict 4/4 gates green on a clean tree; checklists: passed",
+      "files_affected": [],
+      "status": "in_progress",
+      "timestamp": 1794757184.5856383,
+      "timestamp_str": "2026-11-15 18:39:44",
+      "agent": "mistral:cli",
+      "checklists": "passed",
+      "workspaces": [
+        {
+          "name": "mnemo",
+          "path": "projects/mnemo"
+        }
+      ],
+      "continued_from": "kilo:audit"
+    },
+    {
+      "task_id": "mnemo-audit-v1",
+      "phase": "completed",
+      "phase_num": 5,
+      "description": "Task 'mnemo-audit-v1' completed successfully.",
+      "status": "completed",
+      "timestamp": 1794757186.6797283,
+      "timestamp_str": "2026-11-15 18:39:46",
+      "agent": "mistral:cli",
+      "delivery": {
+        "roots": [
+          "."
+        ],
+        "forced": false
+      }
     }
   ]
 }
