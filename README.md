@@ -11,6 +11,8 @@ study it on the days the SM-2 algorithm says it is due, and watch the schedule s
 recall and compress it when you forget. Everything stays in one readable JSON file on your
 machine.
 
+> **Archived**: Complete, fully audited and delivered; retiring at user request (archived 2026-11-15). This project is read-only; its GitHub repository is archived.
+
 ## ⚡ 30-Second Cold-Start Quick Reference
 
 - **Runtime Prerequisites**: Python 3.10 or newer (standard library only; no third-party packages)

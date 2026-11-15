@@ -61,5 +61,11 @@
     "source-available",
     "aegean-license",
     "commercial-license"
-  ]
+  ],
+  "archived": true,
+  "archived_at": "2026-11-15",
+  "archive_reason": "Complete, fully audited and delivered; retiring at user request",
+  "archive_repo": "AegeanWorks/Mnemo",
+  "archive_description": "[ARCHIVED] A dependency-free, local-first spaced-repetition flashcard CLI. Add what you want to remember, study it on the days the SM-2 algorithm says it is due, and watch the schedule stretch as you recall and compress it when you forget. Everything stays in one readable JSON file on your machine.",
+  "archive_origin": "projects/mnemo"
 }
