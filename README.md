@@ -88,6 +88,7 @@ python -m mnemo [--db PATH] remove ID
 ```text
 mnemo/
 ├── .aikit/                   <- this project's memory: record, ledger, decisions, map
+├── .gitattributes            <- LF line endings on every platform (AIKit, ADR-454)
 ├── .gitignore                <- transient AIKit state and local decks excluded
 ├── LICENSE
 ├── LICENSES/                 <- REUSE license texts
