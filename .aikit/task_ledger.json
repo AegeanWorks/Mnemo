@@ -1,52 +1,24 @@
 {
   "version": 1,
   "active_task": {
-    "task_id": "mnemo-audit-v1",
+    "task_id": "mnemo-reforge-run6",
     "last_phase": "phase 4",
     "active_phase": 5,
     "status": "completed",
-    "updated_at": 1794757184.5856383,
+    "updated_at": 1794757854.5526469,
     "owner": "mistral:cli",
-    "started_by": "kilo:audit",
-    "continuations": [
-      {
-        "agent": "mistral:cli",
-        "from": "kilo:audit",
-        "at": 1794757184.5856383
-      }
-    ],
+    "started_by": "mistral:cli",
+    "continuations": [],
     "workspaces": [
       {
         "name": "mnemo",
         "path": "projects/mnemo"
       }
     ],
-    "completed_at": 1794757186.6556137,
-    "completed_head": "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae"
+    "completed_at": 1794757855.0088496,
+    "completed_head": "b481c3b24a2352bd8425c40a826363c0fdb13d99"
   },
   "checkpoints": [
-    {
-      "task_id": "reforge:run-2",
-      "phase": "reforge run",
-      "phase_num": 3,
-      "description": "run started (start=2, step=3, stop=2)",
-      "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1793287508.1770003,
-      "timestamp_str": "2026-10-29 18:25:08",
-      "agent": "opencode"
-    },
-    {
-      "task_id": "reforge:run-2",
-      "phase": "reforge stage 1",
-      "phase_num": 3,
-      "description": "Reforge stage 1: window 2, 2 commit(s), 18 file(s) reviewed (unreviewed), 0 finding(s), 0 repaired",
-      "files_affected": [],
-      "status": "completed",
-      "timestamp": 1793287513.9759285,
-      "timestamp_str": "2026-10-29 18:25:13",
-      "agent": "opencode"
-    },
     {
       "task_id": "reforge:run-3",
       "phase": "reforge run",
@@ -264,6 +236,40 @@
       "timestamp": 1794757811.1116538,
       "timestamp_str": "2026-11-15 18:50:11",
       "agent": "unidentified"
+    },
+    {
+      "task_id": "mnemo-reforge-run6",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "description": "[1/1] complete: reforge run-6 recorded in b481c3b; aikit check mnemo --strict 4/4 before the legacy head; checklists: passed",
+      "files_affected": [],
+      "status": "in_progress",
+      "timestamp": 1794757854.5526469,
+      "timestamp_str": "2026-11-15 18:50:54",
+      "agent": "mistral:cli",
+      "checklists": "passed",
+      "workspaces": [
+        {
+          "name": "mnemo",
+          "path": "projects/mnemo"
+        }
+      ]
+    },
+    {
+      "task_id": "mnemo-reforge-run6",
+      "phase": "completed",
+      "phase_num": 5,
+      "description": "Task 'mnemo-reforge-run6' completed successfully.",
+      "status": "completed",
+      "timestamp": 1794757855.0311255,
+      "timestamp_str": "2026-11-15 18:50:55",
+      "agent": "mistral:cli",
+      "delivery": {
+        "roots": [
+          "."
+        ],
+        "forced": false
+      }
     }
   ]
 }
