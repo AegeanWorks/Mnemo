@@ -155,7 +155,7 @@
             "tests/test_models.py",
             "tests/test_storage.py"
           ],
-          "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-9-df88b1e8e23c.md",
+          "packet": ".aikit/reforge.reviews/stage-9-df88b1e8e23c.md",
           "redacted": 0,
           "reason": "",
           "findings": [
@@ -212,7 +212,7 @@
               ".aikit/project.json",
               "README.md"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-7a0f1d0ed72f.md",
+            "packet": ".aikit/reforge.reviews/stage-1-7a0f1d0ed72f.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -255,7 +255,7 @@
               ".aikit/media.json",
               "README.md"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-2-6ae3fe776988.md",
+            "packet": ".aikit/reforge.reviews/stage-2-6ae3fe776988.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -306,7 +306,7 @@
               ".aikit/media.json",
               "README.md"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-3-d8f506aa591e.md",
+            "packet": ".aikit/reforge.reviews/stage-3-d8f506aa591e.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -368,7 +368,7 @@
               "assets/logo.svg",
               "assets/social-preview.svg"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-4-809ffa44bb88.md",
+            "packet": ".aikit/reforge.reviews/stage-4-809ffa44bb88.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -500,7 +500,7 @@
               "assets/social-preview.svg",
               "pyproject.toml"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-5-85a58923ffb9.md",
+            "packet": ".aikit/reforge.reviews/stage-5-85a58923ffb9.md",
             "redacted": 0,
             "reason": "",
             "findings": [
@@ -629,7 +629,7 @@
               "README.md",
               "pyproject.toml"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-6-41e05619e972.md",
+            "packet": ".aikit/reforge.reviews/stage-6-41e05619e972.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -780,7 +780,7 @@
               "tests/test_storage.py",
               "tests/test_study.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-7-3a792963c369.md",
+            "packet": ".aikit/reforge.reviews/stage-7-3a792963c369.md",
             "redacted": 0,
             "reason": "",
             "findings": [
@@ -848,14 +848,14 @@
             "command": "C:\\Python314\\python.exe -m unittest discover tests",
             "code": 0,
             "passed": true,
-            "output": "..........................................................................[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285653866790500.\n[WARN] C:\\Users\\YUNUS-~1\\AppData\\Local\\Temp\\mnemo-store-0v64zav4\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.\n..[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285653889610700.\n[WARN] C:\\Users\\YUNUS-~1\\AppData\\Local\\Temp\\mnemo-store-rzp8g7o8\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.\n......[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285654012402700.\n[WARN] C:\\Users\\YUNUS-~1\\AppData\\Local\\Temp\\mnemo-store-gf4j0can\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.\n...........\n----------------------------------------------------------------------\nRan 93 tests in 1.318s\n\nOK",
+            "output": "..........................................................................[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285653866790500.\n[WARN] ~\\AppData\\Local\\Temp\\mnemo-store-0v64zav4\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.\n..[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285653889610700.\n[WARN] ~\\AppData\\Local\\Temp\\mnemo-store-rzp8g7o8\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.\n......[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285654012402700.\n[WARN] ~\\AppData\\Local\\Temp\\mnemo-store-gf4j0can\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.\n...........\n----------------------------------------------------------------------\nRan 93 tests in 1.318s\n\nOK",
             "tail": [
               "..........................................................................[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285653866790500.",
-              "[WARN] C:\\Users\\YUNUS-~1\\AppData\\Local\\Temp\\mnemo-store-0v64zav4\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.",
+              "[WARN] ~\\AppData\\Local\\Temp\\mnemo-store-0v64zav4\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.",
               "..[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285653889610700.",
-              "[WARN] C:\\Users\\YUNUS-~1\\AppData\\Local\\Temp\\mnemo-store-rzp8g7o8\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.",
+              "[WARN] ~\\AppData\\Local\\Temp\\mnemo-store-rzp8g7o8\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.",
               "......[WARN] Moved unreadable deck to .corrupt_mnemo.json_1793285654012402700.",
-              "[WARN] C:\\Users\\YUNUS-~1\\AppData\\Local\\Temp\\mnemo-store-gf4j0can\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.",
+              "[WARN] ~\\AppData\\Local\\Temp\\mnemo-store-gf4j0can\\mnemo.json is not valid JSON; restored mnemo.json from mnemo.json.bak.",
               "...........",
               "----------------------------------------------------------------------",
               "Ran 93 tests in 1.318s",
@@ -986,7 +986,7 @@
               "tests/test_stats.py",
               "tests/test_study.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-8-895d819b1e3c.md",
+            "packet": ".aikit/reforge.reviews/stage-8-895d819b1e3c.md",
             "redacted": 0,
             "reason": "",
             "findings": [
@@ -1148,7 +1148,7 @@
               "tests/test_models.py",
               "tests/test_storage.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-9-df88b1e8e23c.md",
+            "packet": ".aikit/reforge.reviews/stage-9-df88b1e8e23c.md",
             "redacted": 0,
             "reason": "",
             "findings": [
@@ -1234,7 +1234,7 @@
             "tests/test_storage.py",
             "tests/test_study.py"
           ],
-          "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-bc6adb7f50ee.md",
+          "packet": ".aikit/reforge.reviews/stage-1-bc6adb7f50ee.md",
           "redacted": 0,
           "reason": "the answer held no findings",
           "findings": []
@@ -1285,7 +1285,7 @@
               "tests/test_storage.py",
               "tests/test_study.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-bc6adb7f50ee.md",
+            "packet": ".aikit/reforge.reviews/stage-1-bc6adb7f50ee.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -1340,7 +1340,7 @@
             "tests/test_deck.py",
             "tests/test_storage.py"
           ],
-          "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-5a9217b4794c.md",
+          "packet": ".aikit/reforge.reviews/stage-1-5a9217b4794c.md",
           "redacted": 0,
           "reason": "the answer held no findings",
           "findings": []
@@ -1380,7 +1380,7 @@
               "tests/test_deck.py",
               "tests/test_storage.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-5a9217b4794c.md",
+            "packet": ".aikit/reforge.reviews/stage-1-5a9217b4794c.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -1439,7 +1439,7 @@
             "tests/test_storage.py",
             "tests/test_study.py"
           ],
-          "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-0e495069eb09.md",
+          "packet": ".aikit/reforge.reviews/stage-1-0e495069eb09.md",
           "redacted": 0,
           "reason": "the answer held no findings",
           "findings": []
@@ -1483,7 +1483,7 @@
               "tests/test_storage.py",
               "tests/test_study.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-0e495069eb09.md",
+            "packet": ".aikit/reforge.reviews/stage-1-0e495069eb09.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -1542,7 +1542,7 @@
             "tests/test_storage.py",
             "tests/test_study.py"
           ],
-          "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-fe356e14e919.md",
+          "packet": ".aikit/reforge.reviews/stage-1-fe356e14e919.md",
           "redacted": 0,
           "reason": "the answer held no findings",
           "findings": []
@@ -1586,7 +1586,7 @@
               "tests/test_storage.py",
               "tests/test_study.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-fe356e14e919.md",
+            "packet": ".aikit/reforge.reviews/stage-1-fe356e14e919.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -1638,7 +1638,7 @@
         "tests/test_storage.py",
         "tests/test_study.py"
       ],
-      "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-fe356e14e919.md",
+      "packet": ".aikit/reforge.reviews/stage-1-fe356e14e919.md",
       "redacted": 0,
       "reason": "awaiting the reviewer's findings",
       "findings": []
@@ -1682,7 +1682,7 @@
           "tests/test_storage.py",
           "tests/test_study.py"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\mnemo\\.aikit\\reforge.reviews\\stage-1-fe356e14e919.md",
+        "packet": ".aikit/reforge.reviews/stage-1-fe356e14e919.md",
         "redacted": 0,
         "reason": "awaiting the reviewer's findings",
         "findings": []

@@ -1,7 +1,7 @@
 # Codebase Map & Symbol Catalog 🗺️
 
 > **AUTO-GENERATED & VERIFIED BY `scripts/update_knowledge_base.py`**
-> This document provides an automated, up-to-date registry of all modules, classes, and exported functions across this repository.
+> This document catalogues Python modules, classes, and exported functions. See Map Coverage for any stack it does not index.
 
 ---
 
@@ -9,8 +9,12 @@
 - **Total Python Modules**: `18`
 - **Total Classes**: `21`
 - **Total Top-Level Functions**: `32`
-- **Total Class Methods**: `154`
-- **Total Source Lines**: `2137`
+- **Total Class Methods**: `158`
+- **Total Source Lines**: `2202`
+
+## 🧭 Map Coverage
+- **Indexed**: python (`18` module(s))
+- **Not indexed by this map**: none (no non-Python source files were found)
 
 ---
 
@@ -51,7 +55,7 @@
 ### [`mnemo/deck.py`](mnemo/deck.py)
 > *Deck operations: adding, editing, removing, listing and reviewing cards.*
 
-**Size**: `156` lines (`6328` bytes)
+**Size**: `157` lines (`6370` bytes)
 
 **Classes:**
 - `class Deck` - *The card operations one command needs, backed by one deck file.*
@@ -85,7 +89,7 @@
 ### [`mnemo/models.py`](mnemo/models.py)
 > *The card and review value objects, their schema bounds and their parsing rules.*
 
-**Size**: `245` lines (`10007` bytes)
+**Size**: `259` lines (`10578` bytes)
 
 **Classes:**
 - `class Card` - *One flashcard and its complete SM-2 scheduling state.*
@@ -111,7 +115,7 @@
 ### [`mnemo/scheduler.py`](mnemo/scheduler.py)
 > *The SM-2 scheduling functions: pure, date-injected, exactly the published algorithm.*
 
-**Size**: `68` lines (`2689` bytes)
+**Size**: `76` lines (`3031` bytes)
 
 **Functions:**
 - `def grade_from_text(text)` - *A grade from one digit 0-5, or from the words again, hard, good and easy.*
@@ -166,7 +170,7 @@
 ### [`mnemo/study.py`](mnemo/study.py)
 > *The study session engine: due queue, reveal, grade and summary, with injected I/O.*
 
-**Size**: `105` lines (`4016` bytes)
+**Size**: `111` lines (`4320` bytes)
 
 **Classes:**
 - `class SessionReport` - *What one study session did, as its summary line reports it.*
@@ -225,7 +229,7 @@
 ### [`tests/test_deck.py`](tests/test_deck.py)
 > *Tests of deck operations over the atomic store.*
 
-**Size**: `131` lines (`5969` bytes)
+**Size**: `141` lines (`6523` bytes)
 
 **Classes:**
 - `class DeckTests`
@@ -246,6 +250,7 @@
   - Method `.test_removing_a_reviewed_card_does_not_reuse_its_id()`
   - Method `.test_remove_card_missing_raises()`
   - Method `.test_entries_filter_by_deck()`
+  - Method `.test_entries_normalize_the_deck_filter()`
   - Method `.test_due_cards_filter_by_deck()`
 
 ---
@@ -253,7 +258,7 @@
 ### [`tests/test_models.py`](tests/test_models.py)
 > *Tests of the card and review value objects and their parsing rules.*
 
-**Size**: `130` lines (`5095` bytes)
+**Size**: `133` lines (`5257` bytes)
 
 **Classes:**
 - `class ParseTests`
@@ -282,7 +287,7 @@
 ### [`tests/test_scheduler.py`](tests/test_scheduler.py)
 > *Tests of the SM-2 scheduling functions, pinned to exact dates and values.*
 
-**Size**: `114` lines (`4985` bytes)
+**Size**: `120` lines (`5312` bytes)
 
 **Classes:**
 - `class GradeParsingTests`
@@ -299,6 +304,7 @@
   - Method `.test_zero_grade_lowers_the_ease()`
   - Method `.test_ease_never_drops_below_the_floor()`
   - Method `.test_out_of_range_quality_is_refused()`
+  - Method `.test_huge_interval_reports_the_triad_instead_of_overflowing()`
   - Method `.test_identity_fields_survive_and_input_is_untouched()`
 - `class DueAndMaturityTests`
   - Method `.test_is_due_compares_iso_dates()`
@@ -312,7 +318,7 @@
 ### [`tests/test_stats.py`](tests/test_stats.py)
 > *Tests of the pure deck statistics over cards, reviews and a fixed day.*
 
-**Size**: `62` lines (`2335` bytes)
+**Size**: `68` lines (`2630` bytes)
 
 **Classes:**
 - `class SummarizeTests`
@@ -321,6 +327,7 @@
   - Method `.test_retention_is_absent_without_reviews()`
   - Method `.test_forecast_covers_seven_days_from_today()`
   - Method `.test_empty_deck()`
+  - Method `.test_overdue_counts_toward_due_today_but_no_forecast_day()`
 
 **Functions:**
 - `def make_card(card_id, **overrides)`
@@ -362,7 +369,7 @@
 ### [`tests/test_study.py`](tests/test_study.py)
 > *Tests of the study session engine over scripted input and captured output.*
 
-**Size**: `158` lines (`7018` bytes)
+**Size**: `169` lines (`7583` bytes)
 
 **Classes:**
 - `class ScriptedInput` - *A read_line double that replays lines and reports EOF as None.*
@@ -381,6 +388,7 @@
   - Method `.test_quit_mid_session_keeps_finished_reviews()`
   - Method `.test_invalid_grade_reprompts_until_valid()`
   - Method `.test_limit_caps_the_session()`
+  - Method `.test_non_positive_limit_is_refused_before_any_review()`
   - Method `.test_one_remaining_card_is_singular()`
   - Method `.test_summary_names_the_next_due_day()`
   - Method `.test_session_without_due_cards_says_so()`
