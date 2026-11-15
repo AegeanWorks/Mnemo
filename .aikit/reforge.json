@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "next_run_id": 6,
+  "next_run_id": 7,
   "active_run": null,
-  "last_run": "run-5",
+  "last_run": "run-6",
   "runs": [
     {
       "id": "run-1",
@@ -1597,100 +1597,434 @@
           "timestamp": "2026-10-29T19:15:31"
         }
       ]
+    },
+    {
+      "id": "run-6",
+      "start": 3,
+      "step": 3,
+      "stop": null,
+      "stage": 2,
+      "window": 6,
+      "audited_commits": [
+        "1843861ba967fccd772980bb71e9d99c1c858b77",
+        "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+        "03a150a828ae60fc137f30e70bf961ea254e5767",
+        "654fb2c1e620df837b246e713b788afea8aedae2",
+        "827945e9049188a00edd8e6459f57dcf0f588d38",
+        "0408cda3eef00af1f332989a952585f1fa380242"
+      ],
+      "status": "stopped",
+      "created": "2026-11-15T18:44:43",
+      "updated": "2026-11-15T18:50:11",
+      "last_audit": {
+        "run": "run-6",
+        "stage": 2,
+        "window": 6,
+        "commits": [
+          "1843861ba967fccd772980bb71e9d99c1c858b77",
+          "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+          "03a150a828ae60fc137f30e70bf961ea254e5767",
+          "654fb2c1e620df837b246e713b788afea8aedae2",
+          "827945e9049188a00edd8e6459f57dcf0f588d38",
+          "0408cda3eef00af1f332989a952585f1fa380242"
+        ],
+        "new_commits": [
+          "654fb2c1e620df837b246e713b788afea8aedae2",
+          "827945e9049188a00edd8e6459f57dcf0f588d38",
+          "0408cda3eef00af1f332989a952585f1fa380242"
+        ],
+        "prior_commits": [
+          "1843861ba967fccd772980bb71e9d99c1c858b77",
+          "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+          "03a150a828ae60fc137f30e70bf961ea254e5767"
+        ],
+        "findings": [],
+        "repairs": [],
+        "counts": {},
+        "reviewed": 14,
+        "review": {
+          "status": "reviewed",
+          "rejected": [],
+          "files": [
+            ".aikit/codebase_map.md",
+            ".aikit/project.json",
+            ".gitignore",
+            "LICENSE",
+            "LICENSES/LicenseRef-AL-1.1.txt",
+            "mnemo/deck.py",
+            "mnemo/models.py",
+            "mnemo/scheduler.py",
+            "mnemo/study.py",
+            "tests/test_deck.py",
+            "tests/test_models.py",
+            "tests/test_scheduler.py",
+            "tests/test_stats.py",
+            "tests/test_study.py"
+          ],
+          "packet": ".aikit/reforge.reviews/stage-run-6-2-654fb2c1e620.md",
+          "redacted": 0,
+          "reason": "the answer held no findings",
+          "method": "host",
+          "coverage": {
+            "reported": 25,
+            "total": 25,
+            "missing": [],
+            "unknown": [],
+            "invalid": []
+          },
+          "findings": []
+        },
+        "skipped": [],
+        "tests": {},
+        "gates": {},
+        "delivery": {
+          "commit": "",
+          "short": "",
+          "pushed": false,
+          "push_error": null,
+          "empty": true,
+          "timestamp": "2026-11-15T18:47:00"
+        },
+        "timestamp": "2026-11-15T18:47:00"
+      },
+      "history": [
+        {
+          "run": "run-6",
+          "stage": 1,
+          "window": 3,
+          "commits": [
+            "1843861ba967fccd772980bb71e9d99c1c858b77",
+            "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+            "03a150a828ae60fc137f30e70bf961ea254e5767"
+          ],
+          "new_commits": [
+            "1843861ba967fccd772980bb71e9d99c1c858b77",
+            "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+            "03a150a828ae60fc137f30e70bf961ea254e5767"
+          ],
+          "prior_commits": [],
+          "findings": [],
+          "repairs": [],
+          "counts": {},
+          "reviewed": 5,
+          "review": {
+            "status": "reviewed",
+            "rejected": [],
+            "files": [
+              ".aikit/codebase_map.md",
+              ".aikit/project.json",
+              ".aikit/task_ledger_archive.jsonl",
+              ".gitattributes",
+              "README.md"
+            ],
+            "packet": ".aikit/reforge.reviews/stage-run-6-1-1843861ba967.md",
+            "redacted": 0,
+            "reason": "the answer held no findings",
+            "method": "host",
+            "coverage": {
+              "reported": 19,
+              "total": 19,
+              "missing": [],
+              "unknown": [],
+              "invalid": []
+            },
+            "findings": []
+          },
+          "skipped": [],
+          "tests": {},
+          "gates": {},
+          "delivery": {
+            "commit": "",
+            "short": "",
+            "pushed": false,
+            "push_error": null,
+            "empty": true,
+            "timestamp": "2026-11-15T18:44:44"
+          },
+          "timestamp": "2026-11-15T18:44:44"
+        },
+        {
+          "run": "run-6",
+          "stage": 2,
+          "window": 6,
+          "commits": [
+            "1843861ba967fccd772980bb71e9d99c1c858b77",
+            "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+            "03a150a828ae60fc137f30e70bf961ea254e5767",
+            "654fb2c1e620df837b246e713b788afea8aedae2",
+            "827945e9049188a00edd8e6459f57dcf0f588d38",
+            "0408cda3eef00af1f332989a952585f1fa380242"
+          ],
+          "new_commits": [
+            "654fb2c1e620df837b246e713b788afea8aedae2",
+            "827945e9049188a00edd8e6459f57dcf0f588d38",
+            "0408cda3eef00af1f332989a952585f1fa380242"
+          ],
+          "prior_commits": [
+            "1843861ba967fccd772980bb71e9d99c1c858b77",
+            "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+            "03a150a828ae60fc137f30e70bf961ea254e5767"
+          ],
+          "findings": [],
+          "repairs": [],
+          "counts": {},
+          "reviewed": 14,
+          "review": {
+            "status": "reviewed",
+            "rejected": [],
+            "files": [
+              ".aikit/codebase_map.md",
+              ".aikit/project.json",
+              ".gitignore",
+              "LICENSE",
+              "LICENSES/LicenseRef-AL-1.1.txt",
+              "mnemo/deck.py",
+              "mnemo/models.py",
+              "mnemo/scheduler.py",
+              "mnemo/study.py",
+              "tests/test_deck.py",
+              "tests/test_models.py",
+              "tests/test_scheduler.py",
+              "tests/test_stats.py",
+              "tests/test_study.py"
+            ],
+            "packet": ".aikit/reforge.reviews/stage-run-6-2-654fb2c1e620.md",
+            "redacted": 0,
+            "reason": "the answer held no findings",
+            "method": "host",
+            "coverage": {
+              "reported": 25,
+              "total": 25,
+              "missing": [],
+              "unknown": [],
+              "invalid": []
+            },
+            "findings": []
+          },
+          "skipped": [],
+          "tests": {},
+          "gates": {},
+          "delivery": {
+            "commit": "",
+            "short": "",
+            "pushed": false,
+            "push_error": null,
+            "empty": true,
+            "timestamp": "2026-11-15T18:47:00"
+          },
+          "timestamp": "2026-11-15T18:47:00"
+        }
+      ],
+      "total_commits": 39
     }
   ],
-  "stage": 1,
-  "window": 2,
+  "stage": 2,
+  "window": 6,
   "audited_commits": [
-    "fe356e14e9193313f87405fff0ce9aad43c56de7",
-    "0e495069eb09c36980d0f3a32b5bc04455e72ce7"
+    "1843861ba967fccd772980bb71e9d99c1c858b77",
+    "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+    "03a150a828ae60fc137f30e70bf961ea254e5767",
+    "654fb2c1e620df837b246e713b788afea8aedae2",
+    "827945e9049188a00edd8e6459f57dcf0f588d38",
+    "0408cda3eef00af1f332989a952585f1fa380242"
   ],
   "last_audit": {
-    "run": "run-5",
-    "stage": 1,
-    "window": 2,
+    "run": "run-6",
+    "stage": 2,
+    "window": 6,
     "commits": [
-      "fe356e14e9193313f87405fff0ce9aad43c56de7",
-      "0e495069eb09c36980d0f3a32b5bc04455e72ce7"
+      "1843861ba967fccd772980bb71e9d99c1c858b77",
+      "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+      "03a150a828ae60fc137f30e70bf961ea254e5767",
+      "654fb2c1e620df837b246e713b788afea8aedae2",
+      "827945e9049188a00edd8e6459f57dcf0f588d38",
+      "0408cda3eef00af1f332989a952585f1fa380242"
     ],
     "new_commits": [
-      "fe356e14e9193313f87405fff0ce9aad43c56de7",
-      "0e495069eb09c36980d0f3a32b5bc04455e72ce7"
+      "654fb2c1e620df837b246e713b788afea8aedae2",
+      "827945e9049188a00edd8e6459f57dcf0f588d38",
+      "0408cda3eef00af1f332989a952585f1fa380242"
     ],
-    "prior_commits": [],
+    "prior_commits": [
+      "1843861ba967fccd772980bb71e9d99c1c858b77",
+      "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+      "03a150a828ae60fc137f30e70bf961ea254e5767"
+    ],
     "findings": [],
     "repairs": [],
     "counts": {},
-    "reviewed": 11,
+    "reviewed": 14,
     "review": {
-      "status": "unreviewed",
+      "status": "reviewed",
       "rejected": [],
       "files": [
         ".aikit/codebase_map.md",
-        "mnemo/cli.py",
+        ".aikit/project.json",
+        ".gitignore",
+        "LICENSE",
+        "LICENSES/LicenseRef-AL-1.1.txt",
         "mnemo/deck.py",
         "mnemo/models.py",
-        "mnemo/storage.py",
+        "mnemo/scheduler.py",
         "mnemo/study.py",
-        "tests/test_cli.py",
         "tests/test_deck.py",
         "tests/test_models.py",
-        "tests/test_storage.py",
+        "tests/test_scheduler.py",
+        "tests/test_stats.py",
         "tests/test_study.py"
       ],
-      "packet": ".aikit/reforge.reviews/stage-1-fe356e14e919.md",
+      "packet": ".aikit/reforge.reviews/stage-run-6-2-654fb2c1e620.md",
       "redacted": 0,
-      "reason": "awaiting the reviewer's findings",
+      "reason": "the answer held no findings",
+      "method": "host",
+      "coverage": {
+        "reported": 25,
+        "total": 25,
+        "missing": [],
+        "unknown": [],
+        "invalid": []
+      },
       "findings": []
     },
     "skipped": [],
     "tests": {},
     "gates": {},
-    "timestamp": "2026-10-29T19:15:31"
+    "delivery": {
+      "commit": "",
+      "short": "",
+      "pushed": false,
+      "push_error": null,
+      "empty": true,
+      "timestamp": "2026-11-15T18:47:00"
+    },
+    "timestamp": "2026-11-15T18:47:00"
   },
   "history": [
     {
-      "run": "run-5",
+      "run": "run-6",
       "stage": 1,
-      "window": 2,
+      "window": 3,
       "commits": [
-        "fe356e14e9193313f87405fff0ce9aad43c56de7",
-        "0e495069eb09c36980d0f3a32b5bc04455e72ce7"
+        "1843861ba967fccd772980bb71e9d99c1c858b77",
+        "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+        "03a150a828ae60fc137f30e70bf961ea254e5767"
       ],
       "new_commits": [
-        "fe356e14e9193313f87405fff0ce9aad43c56de7",
-        "0e495069eb09c36980d0f3a32b5bc04455e72ce7"
+        "1843861ba967fccd772980bb71e9d99c1c858b77",
+        "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+        "03a150a828ae60fc137f30e70bf961ea254e5767"
       ],
       "prior_commits": [],
       "findings": [],
       "repairs": [],
       "counts": {},
-      "reviewed": 11,
+      "reviewed": 5,
       "review": {
-        "status": "unreviewed",
+        "status": "reviewed",
         "rejected": [],
         "files": [
           ".aikit/codebase_map.md",
-          "mnemo/cli.py",
-          "mnemo/deck.py",
-          "mnemo/models.py",
-          "mnemo/storage.py",
-          "mnemo/study.py",
-          "tests/test_cli.py",
-          "tests/test_deck.py",
-          "tests/test_models.py",
-          "tests/test_storage.py",
-          "tests/test_study.py"
+          ".aikit/project.json",
+          ".aikit/task_ledger_archive.jsonl",
+          ".gitattributes",
+          "README.md"
         ],
-        "packet": ".aikit/reforge.reviews/stage-1-fe356e14e919.md",
+        "packet": ".aikit/reforge.reviews/stage-run-6-1-1843861ba967.md",
         "redacted": 0,
-        "reason": "awaiting the reviewer's findings",
+        "reason": "the answer held no findings",
+        "method": "host",
+        "coverage": {
+          "reported": 19,
+          "total": 19,
+          "missing": [],
+          "unknown": [],
+          "invalid": []
+        },
         "findings": []
       },
       "skipped": [],
       "tests": {},
       "gates": {},
-      "timestamp": "2026-10-29T19:15:31"
+      "delivery": {
+        "commit": "",
+        "short": "",
+        "pushed": false,
+        "push_error": null,
+        "empty": true,
+        "timestamp": "2026-11-15T18:44:44"
+      },
+      "timestamp": "2026-11-15T18:44:44"
+    },
+    {
+      "run": "run-6",
+      "stage": 2,
+      "window": 6,
+      "commits": [
+        "1843861ba967fccd772980bb71e9d99c1c858b77",
+        "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+        "03a150a828ae60fc137f30e70bf961ea254e5767",
+        "654fb2c1e620df837b246e713b788afea8aedae2",
+        "827945e9049188a00edd8e6459f57dcf0f588d38",
+        "0408cda3eef00af1f332989a952585f1fa380242"
+      ],
+      "new_commits": [
+        "654fb2c1e620df837b246e713b788afea8aedae2",
+        "827945e9049188a00edd8e6459f57dcf0f588d38",
+        "0408cda3eef00af1f332989a952585f1fa380242"
+      ],
+      "prior_commits": [
+        "1843861ba967fccd772980bb71e9d99c1c858b77",
+        "1d759aa27fc12c1c34e4aab8ad604c8ce032a4ae",
+        "03a150a828ae60fc137f30e70bf961ea254e5767"
+      ],
+      "findings": [],
+      "repairs": [],
+      "counts": {},
+      "reviewed": 14,
+      "review": {
+        "status": "reviewed",
+        "rejected": [],
+        "files": [
+          ".aikit/codebase_map.md",
+          ".aikit/project.json",
+          ".gitignore",
+          "LICENSE",
+          "LICENSES/LicenseRef-AL-1.1.txt",
+          "mnemo/deck.py",
+          "mnemo/models.py",
+          "mnemo/scheduler.py",
+          "mnemo/study.py",
+          "tests/test_deck.py",
+          "tests/test_models.py",
+          "tests/test_scheduler.py",
+          "tests/test_stats.py",
+          "tests/test_study.py"
+        ],
+        "packet": ".aikit/reforge.reviews/stage-run-6-2-654fb2c1e620.md",
+        "redacted": 0,
+        "reason": "the answer held no findings",
+        "method": "host",
+        "coverage": {
+          "reported": 25,
+          "total": 25,
+          "missing": [],
+          "unknown": [],
+          "invalid": []
+        },
+        "findings": []
+      },
+      "skipped": [],
+      "tests": {},
+      "gates": {},
+      "delivery": {
+        "commit": "",
+        "short": "",
+        "pushed": false,
+        "push_error": null,
+        "empty": true,
+        "timestamp": "2026-11-15T18:47:00"
+      },
+      "timestamp": "2026-11-15T18:47:00"
     }
   ]
 }
